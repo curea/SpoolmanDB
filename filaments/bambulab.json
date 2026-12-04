@@ -2241,6 +2241,37 @@
                     "hex": "000000"
                 }
             ]
+        },
+        {
+            "name": "{color_name}",
+            "material": "PPA-CF",
+            "density": 1.25,
+            "weights": [
+                {
+                    "weight": 750,
+                    "spool_weight": 250,
+                    "spool_type": "cardboard"
+                }
+            ],
+            "diameters": [
+                1.75
+            ],
+            "extruder_temp": 290,
+            "extruder_temp_range": [
+                280,
+                310
+            ],
+            "bed_temp": 110,
+            "bed_temp_range": [
+                100,
+                120
+            ],
+            "colors": [
+                {
+                    "name": "Black",
+                    "hex": "000000"
+                }
+            ]
         }
     ]
 }
